@@ -31,7 +31,7 @@ Perfect for environments with restricted, firewalled, or completely absent inter
 ## 🛠️ Technology Stack
 
 *   **Backend & Server:** Node.js (Express, Readline, Child Process)
-*   **Automation:** Python 3 (Minecraft-Launcher-Lib, Shutil, Urllib)
+*   **Automation:** Python 3 (Minecraft-Launcher-Lib, Shutil, ~~Urllib~~ *to be used!*)
 *   **Cross-Platform Core:** Fully compliant with Windows, might be good on Linux as well (including Termux on Android)
 
 ---
